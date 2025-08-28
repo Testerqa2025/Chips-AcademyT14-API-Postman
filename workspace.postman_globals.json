@@ -1,0 +1,147 @@
+{
+	"id": "a6db58b9-b8d9-41f3-874b-9317cb4e6583",
+	"values": [
+		{
+			"key": "mensagemCNPJ",
+			"value": "",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "mensagemName",
+			"value": "",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "mensagemContato",
+			"value": "",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "mensagemNumero",
+			"value": "",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "mensagemerroToken",
+			"value": "",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "mensagemNomeEmpresa",
+			"value": "",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "mensagemCNPJNumeros",
+			"value": "",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "mensagemCNPJMascara",
+			"value": "",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "mensagemCNPJIncorreto",
+			"value": "",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "mensagemContatoCampNumero",
+			"value": "",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "mensagemContatoCampCaracteres",
+			"value": "",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "mensagemContatoSobrenome",
+			"value": "",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "mensagemTelefoneVazio",
+			"value": "",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "mensagemTelefoneLetra",
+			"value": "",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "mensagemTelefoneMascara",
+			"value": "",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "mensagemTelefoneMaisNum",
+			"value": "",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "mensagemTelefoneEstrangeiro",
+			"value": "",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "mensagemEmailVazio",
+			"value": "",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "mensagemEmailDominio",
+			"value": "",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "mensagemEmailEspaço",
+			"value": "",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "mensagemDescrição",
+			"value": "",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "mensagemDescriçãoCampo",
+			"value": "",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "mensagem",
+			"value": "",
+			"type": "any",
+			"enabled": true
+		}
+	],
+	"name": "Globals",
+	"_postman_variable_scope": "globals",
+	"_postman_exported_at": "2025-08-28T12:17:12.795Z",
+	"_postman_exported_using": "Postman/11.60.2"
+}
